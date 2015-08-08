@@ -4,5 +4,6 @@
 3. Restart Glassfish to load jar with driver
 
 # Create JDBC Connection Pool
-## By using Web Admin UI [ from this common address](http://localhost:4848/)
+## By using Web Admin UI 
+1. Glassfish executed by Netbeans response on this [ local address](http://localhost:4848/)
 
