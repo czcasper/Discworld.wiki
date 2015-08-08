@@ -1,9 +1,21 @@
 # Postgresql JDBC driver installation
-1. Download Postgres [JDBC41 Postgresql Driver](https://jdbc.postgresql.org/download.html)
+1. Download Postgresql [JDBC41 Postgresql Driver](https://jdbc.postgresql.org/download.html)
 2. Copy downloaded file into ${GLASFISH_HOME}/domains/${domain used for deployment of application}/lib
 3. Restart Glassfish to load jar with driver
 
 # Create JDBC Connection Pool
 ## By using Web Admin UI 
 1. Glassfish executed by Netbeans response on this [ local address](http://localhost:4848/)
-
+2. In menu Resources/JDBC select JDBC Connection Pools sub menu
+3. Click to button New under Pools title
+4. Fill first page of wizard by following data:
+       1. Pool Name: Postgresql Pool
+       2. Resource Type: javax.sql.DataSource
+       3. Database Driver Vendor: Postgresql 
+5. Press next button to move into second page of wizard
+6. Clean up all Additional Properties in bottom of page
+7. Create new additional properties with following names and values:
+       1. URL: jdbc:postgresql://127.0.0.1:5432/DiscWorldDB
+       2. password: 123456
+       3. user: discworld
+8. Click to finish button to create new connection pool. 
