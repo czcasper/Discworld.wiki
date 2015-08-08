@@ -20,3 +20,5 @@ This steps are expecting there is Postgresql database running on loop back addre
        2. password: 123456
        3. user: discworld
 8. Click to finish button to create new connection pool. 
+# Create JDBC Resources
+
