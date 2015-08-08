@@ -4,7 +4,7 @@
 3. Restart Glassfish to load jar with driver
 
 # Create JDBC Connection Pool
-This steps is expecting there is Postgresql database running on default port which contains database owned by user discworld with name DiscWorldDB. And database allow log in for users with different user name than system (no ident authentication for loop back address)
+This steps are expecting there is Postgresql database running on loop back address and using default port for listening to connection. Postgresql also must contains database owned by user discworld with name DiscWorldDB. Postgresql must allow log in for users with different user name than system (no ident authentication for loop back address)
 ## By using Web Admin UI 
 1. Glassfish executed by Netbeans response on this [ local address](http://localhost:4848/)
 2. In menu Resources/JDBC select JDBC Connection Pools sub menu
