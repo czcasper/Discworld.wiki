@@ -45,7 +45,8 @@ This steps are expecting installed LDAP database which is listening on loop back
        4. Directory: ldap://127.0.0.1
        5. Base DN: dc=discworld
        6. Add property with name: group-search-filter and value member=%d
-6. Press OK button to create new realm
+6. Press OK button to create new realm.
+
 ## Define groups to cover roles in Game
 * developer - represents developer, QA or technical writer access into game system.
 * god - represent players which become to be god in current word.
